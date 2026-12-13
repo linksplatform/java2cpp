@@ -1,3 +1,6 @@
+THIS REPOSITORY IS READONLY, USE INSTEAD: https://github.com/link-foundation/universal-translator 
+
+
 <h1 align="center">java2cpp</h1>
 
 Translator java code to C++ code
